@@ -13,3 +13,5 @@ This Wiki is your go-to resource for learning QueueLang. Here, you’ll find:
 - **Examples and Tutorials**: Check out practical code examples to help you get started.
 
 Whether you’re a beginner just exploring QueueLang or an experienced developer looking to build more advanced projects, this Wiki will help you get the most out of your experience with QueueLang.
+
+Start by exploring the [Getting Started Guide](https://github.com/QueueLang/QueueLang/wiki/Getting-Started), and feel free to dive deeper into the language’s features and documentation.
